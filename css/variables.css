@@ -1,0 +1,9 @@
+/* Paleta da Dra. Carla: verde-azulado da logo Geriatrie e laranja das artes */
+:root {
+  --brand: #23797d; --brand-strong: #1b6367; --brand-deep: #134a4d; --gold: #fbd7b3; --accent: #e07b2e; --wine: #0b3133; --wine-deep: #072325;
+  --bg-1: #fbfaf8; --bg-2: #f2f6f5; --bg-3: #e0ecea; --bg-4: #1b6367; --bg-5: #11454a; --bg-6: #134a4d; --bg-7: #0a2f32;
+  --text: #1a2828; --text-muted: #4a5a5a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #d4e6e5; --line: #e0e9e8;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
